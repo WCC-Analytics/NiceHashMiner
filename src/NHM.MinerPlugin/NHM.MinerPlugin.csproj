@@ -1,5 +1,6 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
+    <PackageReference Include="log4net" Version="3.6.0" />
     <ProjectReference Include="..\NHM.Common\NHM.Common.csproj" />
   </ItemGroup>
 
